@@ -1,0 +1,2 @@
+body{margin:0}body *{transition:all .2s ease}#app{align-items:center;display:flex;flex-direction:column;gap:10vh;height:100vh;justify-content:center;width:100vw}#app #cards{grid-gap:5em;display:grid;gap:5em;grid-template:repeat(2,auto)/repeat(3,auto)}#app #cards *{aspect-ratio:1.5;border:.2em solid #0000;border-radius:.4em;height:12vw}#app #options{display:flex;flex-direction:column;gap:1em}#app #options .option{display:flex;flex-direction:row;gap:2em}
+/*# sourceMappingURL=main.a13d3404.css.map*/
